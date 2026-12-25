@@ -1,0 +1,44 @@
+{
+  "no_bias": {
+    "mean_abs_phi_local": 0.9234229735319022,
+    "mean_abs_mean": 0.27166187189305174,
+    "global_break_rate": 0.0625,
+    "pos_domain_frac": 0.5029296875,
+    "domain_walls_per_seed": 4.5
+  },
+  "bias_0.01": {
+    "mean_abs_phi_local": 1.0037670899494584,
+    "mean_abs_mean": 0.999074203640974,
+    "global_break_rate": 0.984375,
+    "pos_domain_frac": 0.9970703125,
+    "domain_walls_per_seed": 0.0625
+  },
+  "bias_0.05": {
+    "mean_abs_phi_local": 1.0241100790173456,
+    "mean_abs_mean": 1.0241100790173456,
+    "global_break_rate": 1.0,
+    "pos_domain_frac": 1.0,
+    "domain_walls_per_seed": 0.0
+  },
+  "long_20000": {
+    "mean_abs_phi_local": 0.9233926733466907,
+    "mean_abs_mean": 0.27164982177454067,
+    "global_break_rate": 0.0625,
+    "pos_domain_frac": 0.5029296875,
+    "domain_walls_per_seed": 4.5
+  },
+  "cycle": {
+    "e_start": 0.0003793817483248897,
+    "e_vacuum": -14.743215295382583,
+    "dissipated": 14.74199064203477,
+    "reset_cost_potential": 15.507079838986936,
+    "net_cycle": -0.7650891969521663,
+    "note": "fall releases <= reset repays; net <= 0 up to gradient/initial-noise terms"
+  },
+  "excitation": {
+    "one_sided": 0.011025,
+    "symmetric_avg": 0.010025000000000034,
+    "quad_pred": 0.01,
+    "cubic_term": 0.0010000000000000002
+  }
+}
