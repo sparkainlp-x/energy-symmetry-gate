@@ -332,3 +332,23 @@ Run: `python3 mc2.py` (~6.2 min) ·
 `python3 -m unittest test_sim test_mirrors test_ablation test_mc test_mc2 -v`
 Files: `prereg_mc2.md`, `mc2.py`, `test_mc2.py`,
 `results_mc2.json`, `results_mc2.md`. Nothing pushed.
+
+## Energy wave addendum (2026-12-25)
+Question (Jean): launch an energy wave by switching calibration,
+magnetic by inverting calibration? Preregistered `prereg_wave.md`
+(frozen + hashed before code, pilot disclosed), classical toy,
+gyroscopic magnetic analog only, no physics/real-energy claim.
+**8/8 both seed sets, tests 9/9 new (43/43 total).** Step inversion
+of left-half bias launches a front (probe early 0.00016, late
+0.0673), switch work +5.081 ledgered, residual 3.2e-6. Resonant
+kappa switching at 2*omega gains 7.83x = 1 + ledgered work/E0
+(6.831); off-resonance 1.05x, sham 1.0000x — the switch is the
+power supply. Magnetic inversion mirrors handedness exactly
+(diff 0.0, L flips) but same-IC inversion keeps L sign: direction
+reversal needs state mirroring too, calibration alone swaps branch
+frequencies. Magnetic term does zero work (drift < 4e-12).
+Unauthorized switch diff exactly 0.0; observer diff 0.0, leaky
+0.262; sham switch no wave. Kills K-W1..K-W3 not triggered.
+Limits: 1D, by construction, analog only, zero external
+replication. Next: B-sign interface mode conversion, damped
+switch-rate Pareto, external withheld-seed run. Nothing pushed.

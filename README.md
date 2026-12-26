@@ -110,3 +110,20 @@ Files: `prereg_mc2.md`, `mc2.py`, `test_mc2.py`,
 ## Licence
 
 AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP).
+
+## Energy wave addendum (2026-12-25)
+Preregistered separately (`prereg_wave.md`, frozen before code,
+pilot disclosed): **8/8 both seed sets, tests 43/43 total.**
+Inverting the left-half bias calibration launches a wave front
+into the quiet half (probe 0.00016 -> 0.0673), paid by ledgered
+switch work W=+5.081 (residual 3.2e-6). Periodic stiffness
+switching at 2*omega pumps a mode 7.83x, exactly the ledgered
+work (off-resonance 1.05x, sham 1.0000x). Magnetic (gyroscopic
+analog) inversion mirrors handedness exactly (L +0.868 -> -0.868)
+but with the same initial condition does NOT reverse rotation —
+it swaps branch frequencies; the magnetic term does zero work
+(drift < 4e-12). Unauthorized switch: diff exactly 0.0. Detail in
+`results_wave.md`. Nothing pushed yet.
+
+Files: `prereg_wave.md`, `wave.py`, `test_wave.py`,
+`results_wave.json`, `results_wave.md`.
