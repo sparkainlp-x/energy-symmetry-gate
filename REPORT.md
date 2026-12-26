@@ -389,3 +389,27 @@ outside geometry in every arm: forged/unauthorized diff exactly 0.0.
 Next falsifiable: confidence-gated mirror report, q/sigma scaling vs
 cadence, chop-rate vs 1/f drift, T-optimum scaling, external
 withheld-seed replication (still the bottleneck).
+
+## Cascade flash hologram addendum (2026-12-25)
+Question (Jean): cascade inside the wave, symmetry flash, traceable
+holographic recordings? Preregistered `prereg_cascade_flash.md`
+(frozen + hashed before code), classical toy only (1D lattice wave,
+parity projection, Fourier phase-shifting hologram analog), no
+physics/optics/real-energy claim. **A 6/8, B 5/8, FAILs kept, tests
+5/5 new.** Cascade: CF1 FAIL both sets, peak ratio 1.12 vs bar >1.5,
+~440/512 sites fired, ledger closure max residual 0.0025; CF3 gain
+per ledgered energy 22.6 vs sham 2.0 (~11x); exploratory theta=0.6
+peak 1.88, theta=0.8 peak 2.99 — amplification bought with ledgered
+work, triggers saturate. Flash: CF4 PASS A / FAIL B (sham snapshot
+metric flaw, kept); CF5 FAIL both, symmetric MSE ratio 0.497/0.501
+but odd harm 1.38 at sigma=0.3 vs bar >2, exploratory 8.5 at
+sigma=0.1, 89 at sigma=0.03. Hologram: CF6 reconstruction 1.000
+clean / 0.997 at sigma=0.1 / single-frame 0.37; CF7 seal catches
+tamper/forged/replay 100/100; CF8 unauthorized and read-only diff
+exactly 0.0. Law: a cascade is small paid switches the wave throws
+itself, efficient only in place/in phase; a flash is a one-shot
+parity contract; a recording is traceable when phase diversity makes
+it reconstructable and a seal makes every copy checkable. Limits:
+1D, by construction, zero external replication. Next: windowed
+cascade Pareto prereg, flash harm-vs-sigma frontier, hologram
+frame-loss, external withheld-seed run.

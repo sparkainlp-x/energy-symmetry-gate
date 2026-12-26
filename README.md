@@ -163,3 +163,24 @@ Files: `prereg_noise_wave.md`, `noise_wave.py`,
 Classical toys only, zero external replication. Detail in
 `results_planck_gate.md`, `results_mirror_follow.md`,
 `results_light_mirror.md`.
+
+## Cascade flash hologram addendum (2026-12-25)
+Preregistered separately (`prereg_cascade_flash.md`, frozen + hashed
+before code): **A 6/8, B 5/8, FAILs kept, tests 5/5 new.**
+Cascade inside the wave: probe peak ratio 1.12 vs bar >1.5 (CF1 FAIL,
+both sets) — triggers saturate ~440/512 sites, each boost small, but
+ledger closure passed (max residual 0.0025) and downstream gain per
+ledgered energy is 22.6 vs sham 2.0 (~11x, CF3): place and timing
+matter. Exploratory theta=0.6 gives peak 1.88, bought with ledgered
+work. Symmetry flash: one flash keeps the even part forever (parity
+conserved), erases the odd part; odd-truth harm 1.38 at sigma=0.3
+(CF5 FAIL, bar >2) but 8.5 at sigma=0.1 and 89 at sigma=0.03 — scope
+law stands. Traceable hologram: 4-phase reconstruction correlation
+1.000 clean, 0.997 at sigma=0.1, single-frame 0.37; hash chain + HMAC
+seal catches tamper/forged/replay 100/100; unauthorized diff exactly
+0.0. Classical toy only, no physics/optics/real-energy claim, zero
+external replication. Detail in `results_cascade_flash.md`.
+
+Files: `prereg_cascade_flash.md`, `cascade_flash.py`,
+`test_cascade_flash.py`, `results_cascade_flash.json`,
+`results_cascade_flash.md`.

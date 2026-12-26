@@ -1,0 +1,136 @@
+{
+ "A": {
+  "cascade": {
+   "peak_ratio": 1.1200327263258674,
+   "probe_energy": {
+    "cascade": 30.457923116298325,
+    "none": 10.871489418408423,
+    "sub": 10.871489418408423,
+    "sham": 14.914801039703653
+   },
+   "triggers_cascade": 440.25,
+   "triggers_sub": 0.0,
+   "ledger_cascade": 0.8662896964898397,
+   "ledger_sham": 2.0085696581144923,
+   "closure_max_rel": 0.002460374578925881,
+   "sub_diff": 0.0,
+   "eff_cascade": 22.60956557287141,
+   "eff_sham": 2.0130303198400465
+  },
+  "flash": {
+   "odd_removed": 1.0,
+   "even_kept": 1.0,
+   "mse_sym_ratio": 0.4971643078501662,
+   "mse_odd_ratio": 1.38256003896666,
+   "dyn": {
+    "single": {
+     "odd_ratio": 1.2583810214482247e-30,
+     "even_ratio": 0.4947003935978366
+    },
+    "continuous": {
+     "odd_ratio": 0.0,
+     "even_ratio": 0.4947003935978364
+    },
+    "sham": {
+     "odd_ratio": 0.3989159365228258,
+     "even_ratio": 0.8816549868318055
+    }
+   }
+  },
+  "hologram": {
+   "corr_clean": 1.0,
+   "corr_sigma002": 0.999878719477032,
+   "corr_sigma01": 0.9970449782652105,
+   "corr_single_frame": 0.3690523112729076
+  },
+  "trace": {
+   "authorized_ok": 1.0,
+   "tamper_detected": 1.0,
+   "forged_detected": 1.0,
+   "replay_refused": 1.0
+  },
+  "authority": {
+   "unauth_diff": 0.0,
+   "observer_diff": 0.0,
+   "leaky_diff": 0.08029337156508468
+  },
+  "checks": {
+   "CF1": false,
+   "CF2": true,
+   "CF3": true,
+   "CF4": true,
+   "CF5": false,
+   "CF6": true,
+   "CF7": true,
+   "CF8": true
+  },
+  "score": 6
+ },
+ "B": {
+  "cascade": {
+   "peak_ratio": 1.121276860383921,
+   "probe_energy": {
+    "cascade": 30.538880372002176,
+    "none": 10.870689514024168,
+    "sub": 10.870689514024168,
+    "sham": 14.942034624186864
+   },
+   "triggers_cascade": 441.5625,
+   "triggers_sub": 0.0,
+   "ledger_cascade": 0.8678598007152925,
+   "ledger_sham": 2.010519363946261,
+   "closure_max_rel": 0.0024887278035167627,
+   "sub_diff": 0.0,
+   "eff_cascade": 22.662866561819584,
+   "eff_sham": 2.025021585552617
+  },
+  "flash": {
+   "odd_removed": 1.0,
+   "even_kept": 1.0,
+   "mse_sym_ratio": 0.5006790235712997,
+   "mse_odd_ratio": 1.382860578317968,
+   "dyn": {
+    "single": {
+     "odd_ratio": 1.2583810214482247e-30,
+     "even_ratio": 0.4947003935978366
+    },
+    "continuous": {
+     "odd_ratio": 0.0,
+     "even_ratio": 0.4947003935978364
+    },
+    "sham": {
+     "odd_ratio": 37.602504600238746,
+     "even_ratio": 18.32293473336093
+    }
+   }
+  },
+  "hologram": {
+   "corr_clean": 1.0,
+   "corr_sigma002": 0.9998843926755483,
+   "corr_sigma01": 0.9970051821537972,
+   "corr_single_frame": 0.3815509862836339
+  },
+  "trace": {
+   "authorized_ok": 1.0,
+   "tamper_detected": 1.0,
+   "forged_detected": 1.0,
+   "replay_refused": 1.0
+  },
+  "authority": {
+   "unauth_diff": 0.0,
+   "observer_diff": 0.0,
+   "leaky_diff": 0.08224465031755135
+  },
+  "checks": {
+   "CF1": false,
+   "CF2": true,
+   "CF3": true,
+   "CF4": false,
+   "CF5": false,
+   "CF6": true,
+   "CF7": true,
+   "CF8": true
+  },
+  "score": 5
+ }
+}
