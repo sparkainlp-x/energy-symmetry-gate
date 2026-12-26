@@ -2,8 +2,8 @@
 
 | file | sha256 |
 |---|---|
-| README.md | 56be60ec7fe019ddcebf9caf5110a45203b149faade83745d6747f9d1733aa7e |
-| REPORT.md | db6ebe189219908d89a7171df2064415b1c4dd93f98f51e0176b7e30b4470928 |
+| README.md | 0fb6e5fd6224c804ac338ac5b967db2bd72b0ce8158fa755aa0bccb94fe55105 |
+| REPORT.md | dd75810279576da62dd9372387247363a1708cf293479c6b278a63405e023328 |
 | ablation.py | 3cc670cf4c075a8ec57147276afef7abdf609200d34b9e7cb6d9ad75abc03aa8 |
 | analysis.json | 3e444cd96c3e3ee868f607c0d5dbc39c2b8b04949b7b3d710f44f7fb60f6d02d |
 | analysis.py | 1d2646e8c2b616ce8f37aeecfa71e11b92b42dfc7694e07aab36407d7e828377 |
@@ -14,6 +14,7 @@
 | mc2.py | 728e67bb133bf5ec4c64d340a9aae7bb26b5185fe2f582a384dcec450825539d |
 | mirror_follow.py | 4ea769444a1e675ff4adeb708bfccecb669b3b80947e36d9bdd55511f8c7058e |
 | mirrors.py | 25bd17e8d85f4ea0d60930ab152d1a1b50981dd3a399e80d59d7ce4c328b7362 |
+| moving_mirror.py | e15190659290fd09055098103c355b2bfbb03433265db3ccb9be70adc36bd485 |
 | noise_wave.py | c7aadfcbfc0a12c30bb12bc7952b91c24ca9a116687920b1402c1f4d6b9630fe |
 | planck_gate.py | aff5db0f7cb95d40f6d9e54ab9bb019b0141636a6dcef1a8798079deb5bb4ad4 |
 | prereg.md | 4b4a3e2656a509328f7cdd0b4b65803e3759eae480d592b034b1183852b22505 |
@@ -24,6 +25,7 @@
 | prereg_mc2.md | 3b440d0a6c0bf30150fab972e0a3cec001d539133b051fb45f5efdd74efca599 |
 | prereg_mirror_follow.md | 005de91d5844fa180a06ece982b67014b8008f3003ced37ce9948ffe5737565a |
 | prereg_mirrors.md | 7d5180f85070da1fef49949db7f1afbe7c141915f95b6323c63efce720ceb1ed |
+| prereg_moving_mirror.md | 1d6b43ba119b8b526deb5b3e7ef6c7098d813a533ac8aa4f219ba8a3332bb782 |
 | prereg_noise_wave.md | 1932ae65b055551e8f458da9319b6e79d950809dfd9419dd4e9971fa48b013e1 |
 | prereg_planck_gate.md | 5e3b8039c32fa9459c778cde00ec15ebcb0dfbc10b41666748fcfa0d454d1384 |
 | prereg_wave.md | 744a11bb3ec5459789704e9bb880fe41791bb77a9c7891bf5e8eaeca64637eb1 |
@@ -44,6 +46,8 @@
 | results_mirror_follow.md | 40b05a5c04d5868f461cbe34cfd935f83a44e9d15fe37d77e39f12d13cca2430 |
 | results_mirrors.json | 4a6d3a4c2e17d3e9481dbad1d542aa64fe014d81f6eb14ee837f73dd20bd917e |
 | results_mirrors.md | 6ef0b23dc6ec453104b8e47a489417caa5b23ad6c7d62a49049f3673ec7fe5d1 |
+| results_moving_mirror.json | ca31580ef7d7dde0fb44edd7dfa8059efc5f936c9519313ec7041b2c10fe461b |
+| results_moving_mirror.md | 277f7db142cfe59962a6ae0601eb9e0732ac6a804e37c20d99e641b70309896d |
 | results_noise_wave.json | f078740cd8a4a39f8389bd60d0b8500cafb924b6a6b2b2fac450ebe41a084d7d |
 | results_noise_wave.md | ec223a73463e7256c90f066d1efa9a8194e476426778865b9b864f7251a78e55 |
 | results_planck_gate.json | 6409930be9847218da8e4cb9a53bfb1d620080da0fbf5551b1ed2047407a82df |
@@ -60,6 +64,7 @@
 | test_mc2.py | 381d5aadc66f22e5c85020c6430a546895a7608cc6ad1a527258704c379dfc75 |
 | test_mirror_follow.py | 4453f81d4333e92ad9766028b85dcef9e8a6608196d972e2056815541fc30920 |
 | test_mirrors.py | 1bda4bba599b369cf60346449a8872ceacbc5c284551437856f636ca477c6afe |
+| test_moving_mirror.py | 23c14c311e5b529745faa58e8a4ca2253388f4cfdc7d37f111cd3680551dd092 |
 | test_noise_wave.py | 65375b4e1aa1ac085b9f18f642413ba1c87742185c31bd9634a88c18c717a9d5 |
 | test_planck_gate.py | ca391245e60276405d6d1de3c69600d1cb2ba37792ae4f61dff6e3b60f637a22 |
 | test_sim.py | 5ff34d02c4134666f315e1e86e84d9ea7d5961078ad67935985f626a0c8a65ae |

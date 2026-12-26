@@ -217,3 +217,24 @@ replication. Detail in `results_wave_delay.md`.
 Files: `prereg_wave_delay.md`, `wave_delay.py`,
 `test_wave_delay.py`, `results_wave_delay.json`,
 `results_wave_delay.md`.
+
+## Moving mirror transfer addendum (2026-12-26)
+Preregistered separately (`prereg_moving_mirror.md`, frozen + hashed
+before code, sha256 1d6b43ba..., content unchanged on integration):
+**11/12 both seed sets, MM2 FAIL kept, tests 3/3 new, 78/78 total.**
+Sparky moves the mirror with the wave so the observer can still check
+first. Moving mirror upgrades epsilon/seam/infinity-SETIE/noise
+archetypes if truth is symmetric around the moving axis, tracker lag
+under ~4 sites, schedule secret where it is a challenge: epsilon drift
+MSE raw 0.0895, static mirror 0.1133 (worse than raw), moving oracle
+0.0461, tracker 0.0522; seam AUC moving 1.000 vs static 0.536/0.522;
+secret rotating axis mimicry pass 0.000, leaked 1.000; pair average
+halves null pumping, Planck gate still required. MM2 FAIL: wrong-way
+mirror beat static — near-miss calibration hurts most. Asymmetric harm
+and legit-asymmetry quarantine cost transfer; quarantine-only, never a
+gate. Classical toy only, no physics/optics/brain/medical claim, zero
+external replication. Detail in `results_moving_mirror.md`.
+
+Files: `prereg_moving_mirror.md`, `moving_mirror.py`,
+`test_moving_mirror.py`, `results_moving_mirror.json`,
+`results_moving_mirror.md`.
