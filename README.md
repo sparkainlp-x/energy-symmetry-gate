@@ -16,7 +16,8 @@ Zero external replication.
 python3 sim.py          # preregistered arms A/B, writes results.json (~100 s)
 python3 analysis.py     # exploratory domains/bias/cycle, writes analysis.json
 python3 mirrors.py      # symmetry mirrors addendum, writes results_mirrors.json
-python3 -m unittest test_sim test_mirrors -v
+python3 ablation.py     # A1-A8 ablation/adversarial, writes results_ablation.json (~3.5 min)
+python3 -m unittest test_sim test_mirrors test_ablation -v
 ```
 
 ## Headline (2026-12-25)
@@ -54,14 +55,57 @@ the energy door: authorized inject, fake inject (no key), mirror average,
 tiny bias, read-only observe, reset cycle. The ledger must balance;
 unauthorized injection changes exactly nothing.
 
+## Ablation & adversarial stress addendum (2026-12-25)
+Preregistered separately (`prereg_ablation.md`, frozen before code):
+**6/8, A2/A4 FAILs kept, tests 23/23 total.** Domain walls pin and
+scale with lattice size (A1); bias h=0.01 selects the vacuum at small
+initial noise but missed the 0.90 bar on seed set B at sigma0=0.1
+(A2 FAIL, 14/16); reset work is non-monotonic in ramp duration — a
+hysteresis hump, fastest reset nearly net-free, intermediate reset
+costliest, no cycle creates energy (A4 FAIL on monotonicity/closure);
+mirror-averaging crossover rho*=0.491/0.493 vs theory 0.5 (A6);
+100,000 unauthorized gate attempts (missing/forged/replay/dust/
+nonfinite) all rejected, state/ledger diff exactly 0.0 (A7);
+Verlet drift scales as dt^2, slope 1.998 (A8). Detail in REPORT.md
+ablation section and `results_ablation.json`. Nothing pushed yet.
+
 Files: `prereg.md` (frozen before code), `sim.py`, `analysis.py`,
 `test_sim.py`, `results.json`, `analysis.json`, `results.md`,
 `prereg_mirrors.md`, `mirrors.py`, `test_mirrors.py`,
-`results_mirrors.json`, `results_mirrors.md`, `REPORT.md`, `game.html`,
+`results_mirrors.json`, `results_mirrors.md`, `prereg_ablation.md`,
+`ablation.py`, `test_ablation.py`, `results_ablation.json`,
+`results_ablation.md`, `prereg_mc.md`, `mc.py`, `test_mc.py`,
+`results_mc.json`, `results_mc.md`, `REPORT.md`, `game.html`,
 `MANIFEST.md`.
 
 From Fredericton, disability-led. Check first. Keep the break.
 No one left behind.
+
+## Monte Carlo uncertainty addendum (2026-12-25)
+Preregistered separately (`prereg_mc.md`, frozen before code):
+**4/5, MC1 FAIL kept, tests 28/28 total.** M=512 paired initial
+conditions: alignment at bias h=0.01, sigma0=0.1 is 0.844, Wilson
+95% CI [0.810, 0.873] — width 0.063 misses the frozen <0.06 bar
+(MC1 FAIL), and descriptively the old A2 0.90 bar was not bad luck
+at n=16; h=0.03 selects 512/512. Walls at h=0: mean 4.56,
+P(walls>=1)=0.996; paired h=0.03 removes 4.50 walls on average.
+Mirror estimator crossover rho*=0.498, CI width ~0.005 at M=4096.
+Detail in REPORT.md Monte Carlo section. Nothing pushed yet.
+
+## Monte Carlo threshold-curve addendum (2026-12-25)
+Preregistered separately (`prereg_mc2.md`, frozen before code):
+**6/6, tests 34/34 total.** The MC1 fix is sample size, not a moved
+bar (MC1 FAIL stands): M=2048 fresh paired initial conditions give
+alignment at h=0.01, sigma0=0.10 of 0.865, Wilson 95% CI
+[0.849, 0.879], width 0.030 — the interval now formally excludes
+the old A2 0.90 bar. Threshold h90=0.0116, paired-bootstrap CI
+[0.0110, 0.0121]; alignment 0.990 at h=0.019, saturated 1.000 from
+h=0.022. But sign alignment is not wall clearing: at h=0.013,
+92.9% of aligned states still carry >=2 domain walls. Detail in
+REPORT.md threshold-curve section. Nothing pushed yet.
+
+Files: `prereg_mc2.md`, `mc2.py`, `test_mc2.py`,
+`results_mc2.json`, `results_mc2.md`.
 
 ## Licence
 

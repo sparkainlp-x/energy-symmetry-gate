@@ -1,22 +1,34 @@
-<!-- SPDX-License-Identifier: AGPL-3.0-only -->
-<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
-
 # Manifest
 
 | file | sha256 |
 |---|---|
-| README.md | 1ab06581d60879c8d5e8ff79fcdc5b35bc5649fa7e5a11ccbc4a22a008e5a680 |
-| REPORT.md | fcade7d6f9c44202254c6e6245e988b5db6309ed053757db0335117c7d56b9b6 |
+| README.md | 0361a072e91274e5abef4897c4f03b2ed00b8cf5ad4acaa93eeaea2efaae9abb |
+| REPORT.md | 66eb2ebb69275ff3b090b8d583a0e6bdc1bfb10e1b890ce1bb10d8e22168f3d4 |
+| ablation.py | 3cc670cf4c075a8ec57147276afef7abdf609200d34b9e7cb6d9ad75abc03aa8 |
 | analysis.json | 3e444cd96c3e3ee868f607c0d5dbc39c2b8b04949b7b3d710f44f7fb60f6d02d |
 | analysis.py | 1d2646e8c2b616ce8f37aeecfa71e11b92b42dfc7694e07aab36407d7e828377 |
 | game.html | 670d99acc98e11a5e7acdd5e1cf10f19c6b0e68242138906bfe24e30e114d36c |
+| mc.py | 8cd7350924ee25a34da7529203779f94ab7299d288a3752999686d8e7ece1a07 |
+| mc2.py | 728e67bb133bf5ec4c64d340a9aae7bb26b5185fe2f582a384dcec450825539d |
 | mirrors.py | 25bd17e8d85f4ea0d60930ab152d1a1b50981dd3a399e80d59d7ce4c328b7362 |
 | prereg.md | 4b4a3e2656a509328f7cdd0b4b65803e3759eae480d592b034b1183852b22505 |
+| prereg_ablation.md | e74be146a586777ae37f37d90020dc3f775c25e944c14823cedd1f11db1dc45d |
+| prereg_mc.md | c325bc35dd05d5c778a864043eed954e37ad1e5430f019ba7902e97faab9d9c4 |
+| prereg_mc2.md | 3b440d0a6c0bf30150fab972e0a3cec001d539133b051fb45f5efdd74efca599 |
 | prereg_mirrors.md | 7d5180f85070da1fef49949db7f1afbe7c141915f95b6323c63efce720ceb1ed |
 | results.json | 205a28dac3d40161efb7ecc401b3bf2d71ab264d1654dc3e3ed4d4385fe5e6ab |
 | results.md | af04f46ac8cdd2bd088f87568413f013eb9fceec92ef88f9610daff03ccb3b1c |
+| results_ablation.json | 59417183d8f65dc41eb1bd6a35705597407278569a107a8042cf601c6e32d2cd |
+| results_ablation.md | a8bf3f9ec853c5ea4205bb16dafb97335e30669b86b39454e7fb4d3555f18af9 |
+| results_mc.json | 0d1f82265fb546e9ac6de30964b558b65e45ebcae09b464df3ab642b87749726 |
+| results_mc.md | 62a3e9f5ecac6d9f3d2c5a08d9874f10d2295816c481ebe9c355621ffd9f0f96 |
+| results_mc2.json | b78b4556778fff0c8467da750264e0a45725211014cd631d16aa0e9065179bc6 |
+| results_mc2.md | d874c657cb8bc6377f20d4ed377cc6caa7c7930959aabcd23626ef78be2eab43 |
 | results_mirrors.json | 4a6d3a4c2e17d3e9481dbad1d542aa64fe014d81f6eb14ee837f73dd20bd917e |
 | results_mirrors.md | 6ef0b23dc6ec453104b8e47a489417caa5b23ad6c7d62a49049f3673ec7fe5d1 |
 | sim.py | d70e972b5be194177665af56285c7282434a47466881d839e11227525333cdf9 |
+| test_ablation.py | c15e4ff6a1f9eb5b6a7f22e97750a61e46c86e90718234e3e63770c10d60223b |
+| test_mc.py | 2b887a547b1ca9faa3dd2679c986a371bb99044009441972612aabdfabb2ded1 |
+| test_mc2.py | 381d5aadc66f22e5c85020c6430a546895a7608cc6ad1a527258704c379dfc75 |
 | test_mirrors.py | 1bda4bba599b369cf60346449a8872ceacbc5c284551437856f636ca477c6afe |
 | test_sim.py | 5ff34d02c4134666f315e1e86e84d9ea7d5961078ad67935985f626a0c8a65ae |
