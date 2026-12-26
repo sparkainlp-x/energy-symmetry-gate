@@ -351,4 +351,4 @@ Unauthorized switch diff exactly 0.0; observer diff 0.0, leaky
 0.262; sham switch no wave. Kills K-W1..K-W3 not triggered.
 Limits: 1D, by construction, analog only, zero external
 replication. Next: B-sign interface mode conversion, damped
-switch-rate Pareto, external withheld-seed run. Nothing pushed.
+switch-rate Pareto, external withheld-seed run.

@@ -7,7 +7,7 @@ Maxwell electromagnetism or a real magnet. No physics / real-energy
 claim. Preregistered in `prereg_wave.md` (frozen + hashed before
 code, pilot disclosed there). Seed sets A 25250000+i / B 25250100+i,
 n=16 where noise is used; deterministic arms identical across sets
-by construction. Zero external replication. Nothing pushed.
+by construction. Zero external replication.
 
 ## Score: 8/8 both seed sets, tests 9/9 (43/43 total suite)
 

@@ -123,7 +123,7 @@ analog) inversion mirrors handedness exactly (L +0.868 -> -0.868)
 but with the same initial condition does NOT reverse rotation —
 it swaps branch frequencies; the magnetic term does zero work
 (drift < 4e-12). Unauthorized switch: diff exactly 0.0. Detail in
-`results_wave.md`. Nothing pushed yet.
+`results_wave.md`.
 
 Files: `prereg_wave.md`, `wave.py`, `test_wave.py`,
 `results_wave.json`, `results_wave.md`.
