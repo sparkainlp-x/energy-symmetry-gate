@@ -352,3 +352,40 @@ Unauthorized switch diff exactly 0.0; observer diff 0.0, leaky
 Limits: 1D, by construction, analog only, zero external
 replication. Next: B-sign interface mode conversion, damped
 switch-rate Pareto, external withheld-seed run.
+
+## Noise-on-wave addendum (2026-12-25)
+Question (Jean): add noise to the wave, more effective?
+Preregistered `prereg_noise_wave.md` (frozen + hashed before
+code), classical toy, no physics/real-energy claim. **6/8 both
+seed sets, NW2/NW3 FAILs kept, tests 4/4 new.**
+Linear arm: raw probe RMS 0.029 -> 0.036/0.037 (sigma=0.03) ->
+0.077/0.080 (sigma=0.1), but coherent SNR falls 13.6 -> 1.36 ->
+0.41; noise energy ledgered, scales sigma^2, exceeds switch work
+at sigma=0.1 (2.91 vs 2.52); efficiency 0.91x at sigma=0.03
+(NW2 bar <0.5x missed, kept), 0.46x at sigma=0.1. Parametric
+pump jitter-robust: gain clean 8.80 -> 6.54/5.99 at sigma_t=0.3
+(NW3 bar <0.5x missed, kept; monotonic held); kappa noise hurts
+(7.95/7.81). Observer noise diff exactly 0.0, MSE = sigma^2.
+Nonlinear arm: intermediate Langevin noise unpins walls —
+T=0 positive fraction 0.51/0.48, walls 4.6; T=0.03 optimum
+0.86/0.84, walls 1.2/1.3; T=0.4 order collapses, walls 17.
+Noise helps stuck nonlinear doors, never fuels a linear wave.
+Limits: 1D, by construction, zero external replication. Next:
+T-optimum scaling prereg, jitter half-gain threshold, external
+withheld-seed run. Push only on Jean's word.
+
+## Deep synthesis: noise + Planck + mirror + light (2026-12-25)
+Scores: noise-wave 6/8 (NW2/NW3 FAILs), Planck gate 7/8 (PG3 FAIL),
+mirror-follow 8/8, light-mirror 8/8. One law across all four:
+**modulation is a contract about what follows it.** Noise added to a
+linear wave is paid amplitude, not effectiveness (SNR 13.6->0.41);
+the same noise unpins nonlinear walls (0.51->0.86 aligned) inside a
+window. A deadband gate buys abstention, never accuracy, and 2sigma
+is not protective (3.3sigma is, here). A calibrated mirror follows
+and reports at oracle level; a wrong mirror is worse than none, and
+a flipped report absorbs nothing. Chop/mirror/combined each cancel
+only backgrounds that do not follow the modulation. Authority stays
+outside geometry in every arm: forged/unauthorized diff exactly 0.0.
+Next falsifiable: confidence-gated mirror report, q/sigma scaling vs
+cadence, chop-rate vs 1/f drift, T-optimum scaling, external
+withheld-seed replication (still the bottleneck).

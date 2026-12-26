@@ -127,3 +127,39 @@ it swaps branch frequencies; the magnetic term does zero work
 
 Files: `prereg_wave.md`, `wave.py`, `test_wave.py`,
 `results_wave.json`, `results_wave.md`.
+
+## Noise-on-wave addendum (2026-12-25)
+Preregistered separately (`prereg_noise_wave.md`, frozen + hashed
+before code): **6/8 both seed sets, NW2/NW3 FAILs kept, tests
+4/4 new.** Adding noise makes the wave louder, not
+more effective: raw probe RMS rises (0.029 -> 0.077 at sigma=0.1)
+only by paid noise energy, coherent SNR falls monotonically
+(13.6 -> 0.41), efficiency per paid energy falls (0.46x at
+sigma=0.1), and switch-timing jitter reduces parametric gain
+(clean 8.80 -> 6.54/5.99 at sigma_t=0.3; robust, NW3 bar missed).
+The exception is the nonlinear pinned-wall arm: intermediate
+thermal noise (T~0.03-0.06) unpins domain walls so bias h=0.01
+aligns the state (positive fraction 0.51 -> 0.86, walls 4.6 ->
+1.2); T>=0.2 destroys order. Noise is a key for stuck doors,
+not fuel for waves. Detail in `results_noise_wave.md`.
+
+Files: `prereg_noise_wave.md`, `noise_wave.py`,
+`test_noise_wave.py`, `results_noise_wave.json`,
+`results_noise_wave.md`.
+
+## Planck gate / mirror-follow / light-mirror addenda (2026-12-25)
+- Planck measure gate (`prereg_planck_gate.md`): **7/8, PG3 FAIL kept.**
+  Read-only observer diff 0.0; ungated write-back pumps the null;
+  q=2sigma cuts corrections 10x but not pumped motion (ratio 0.82);
+  protective q~3.3sigma. Threshold is not authority.
+- Mirror-follow (`prereg_mirror_follow.md`): **8/8.** Mirror pair
+  RMSE 0.87 sites vs raw 9.56; signed report to calibrator absorbs
+  ~91.5% wave energy, flipped report ~0.03%, forged diff 0.0.
+  Wrong-calibration mirror loses lock completely.
+- Light-mirror (`prereg_light_mirror.md`): **8/8.** On/off chop
+  cancels background (~405x MSE), mirror flip better (~1620x),
+  combined survives mirror-flipping stray light. Each modulation
+  cancels only the background that does not follow it.
+Classical toys only, zero external replication. Detail in
+`results_planck_gate.md`, `results_mirror_follow.md`,
+`results_light_mirror.md`.
