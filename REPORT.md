@@ -413,3 +413,21 @@ it reconstructable and a seal makes every copy checkable. Limits:
 1D, by construction, zero external replication. Next: windowed
 cascade Pareto prereg, flash harm-vs-sigma frontier, hologram
 frame-loss, external withheld-seed run.
+
+## Wave delay propulsion addendum (2026-12-25)
+Question (Jean): wave movement + time delays for higher propulsion?
+Preregistered `prereg_wave_delay.md` (frozen + hashed before code,
+sha256 b2633b48..., content unchanged on integration), classical toy
+only (phased-array phasor analog, propulsion = momentum-flux proxy
+I*cos(theta) at fixed total emitted power), no physics/spacecraft/
+real-energy claim. **8/8 both seed sets, tests 6/6 new, 75/75 total.**
+Optimal delay recovers coherent 256=N^2 at N=16 theta=20deg (123x vs
+zero-delay 2.07 near array null, disclosed); reversed 1.28 < zero;
+sham 0.063/0.073 of optimal; quantization 2-bit 0.811 / 1-bit 0.398;
+jitter sigma 0.25/0.5/1.0 retains 0.942/0.786/0.385; thrust per paid
+energy = N; true delay vs phase shift broadband 2.75x; 100 forged
+delay changes and read-only observer diff exactly 0.0. Law: delay
+aims paid energy, never creates it; precision is the price, sign is
+authority. Limits: far-field phasor toy, unit amplitudes, no coupling/
+losses, zero external replication. Next: amplitude taper vs sidelobe
+leakage, delay + mirror-follow closed loop, external withheld-seed run.

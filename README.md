@@ -184,3 +184,23 @@ external replication. Detail in `results_cascade_flash.md`.
 Files: `prereg_cascade_flash.md`, `cascade_flash.py`,
 `test_cascade_flash.py`, `results_cascade_flash.json`,
 `results_cascade_flash.md`.
+
+## Wave delay propulsion addendum (2026-12-25)
+Preregistered separately (`prereg_wave_delay.md`, frozen + hashed
+before code): **8/8 both seed sets, tests 6/6 new, 75/75 total.**
+Sparky lines up the little waves so they all push the same way at
+the same time. Time delays aim fixed paid wave energy coherently:
+optimal delay recovers full N^2 intensity (256 at N=16, theta=20deg;
+123x vs zero-delay near an array null, disclosed), reversed delay
+anti-aims (1.28 < 2.07), sham random delays incoherent
+(0.063/0.073 of optimal), 2-bit delay retains 0.811, 1-bit 0.398,
+jitter sigma=1.0 rad retains 0.385, thrust per paid energy = N,
+true time delay beats phase shift broadband 2.75x, 100 forged delay
+changes diff exactly 0.0. Delay is a steering wheel, not fuel:
+whoever holds the delay calibration holds the direction. Classical
+toy only, no physics/spacecraft/real-energy claim, zero external
+replication. Detail in `results_wave_delay.md`.
+
+Files: `prereg_wave_delay.md`, `wave_delay.py`,
+`test_wave_delay.py`, `results_wave_delay.json`,
+`results_wave_delay.md`.
