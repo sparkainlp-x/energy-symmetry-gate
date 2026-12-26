@@ -156,7 +156,8 @@ tests 23/23 total (5 original + 9 mirrors + 9 ablation).**
 Prereg frozen before ablation code (`prereg_ablation.md`,
 sha256 e74be146a586777ae37f37d90020dc3f775c25e944c14823cedd1f11db1dc45d).
 Frozen original/mirror files verified unchanged before and after.
-Python 3.12.3, NumPy 1.26.4. Nothing pushed.
+Python 3.12.3, NumPy 1.26.4. Pushed to GitHub (main `e7b3bfc`,
+2026-12-25, includes all addenda in this report).
 
 Corrections to the external draft, declared in the prereg before code:
 actual `sim.py` constants are mu2=1, lam=1, vacua +/-1 (not lam=0.25,
@@ -233,8 +234,7 @@ Run: `python3 ablation.py` (~3.5 min) ·
 `python3 -m unittest test_sim test_mirrors test_ablation -v`
 Files: `prereg_ablation.md`, `ablation.py`, `test_ablation.py`,
 `results_ablation.json`, `results_ablation.md` in
-`~/workspace/energy-symmetry-gate/`. Nothing pushed; push only on
-Jean's explicit word.
+`~/workspace/energy-symmetry-gate/`. Pushed (main `e7b3bfc`).
 
 ## Monte Carlo uncertainty addendum (2026-12-25)
 
@@ -269,7 +269,7 @@ sigma0=0.10, gamma=0.20, 20000 steps; estimator M=4096.
 Run: `python3 mc.py` (~2.2 min) ·
 `python3 -m unittest test_sim test_mirrors test_ablation test_mc -v`
 Files: `prereg_mc.md`, `mc.py`, `test_mc.py`, `results_mc.json`,
-`results_mc.md`. Nothing pushed; push only on Jean's explicit word.
+`results_mc.md`. Pushed (main `e7b3bfc`).
 
 ## Monte Carlo threshold-curve addendum (2026-12-25)
 
@@ -326,12 +326,12 @@ local fresh seeds only, split-half is internal replication, zero
 external replication — still the bottleneck. Next falsifiable:
 wall-clearing threshold curve (P(walls=0) vs h) under its own
 prereg; h90 vs gamma/kappa/L scaling; external withheld-seed run
-of mc2.py. Push only on Jean's word.
+of mc2.py.
 
 Run: `python3 mc2.py` (~6.2 min) ·
 `python3 -m unittest test_sim test_mirrors test_ablation test_mc test_mc2 -v`
 Files: `prereg_mc2.md`, `mc2.py`, `test_mc2.py`,
-`results_mc2.json`, `results_mc2.md`. Nothing pushed.
+`results_mc2.json`, `results_mc2.md`. Pushed (main `e7b3bfc`).
 
 ## Energy wave addendum (2026-12-25)
 Question (Jean): launch an energy wave by switching calibration,
@@ -372,7 +372,7 @@ T=0 positive fraction 0.51/0.48, walls 4.6; T=0.03 optimum
 Noise helps stuck nonlinear doors, never fuels a linear wave.
 Limits: 1D, by construction, zero external replication. Next:
 T-optimum scaling prereg, jitter half-gain threshold, external
-withheld-seed run. Push only on Jean's word.
+withheld-seed run.
 
 ## Deep synthesis: noise + Planck + mirror + light (2026-12-25)
 Scores: noise-wave 6/8 (NW2/NW3 FAILs), Planck gate 7/8 (PG3 FAIL),
@@ -395,8 +395,8 @@ Question (Jean): cascade inside the wave, symmetry flash, traceable
 holographic recordings? Preregistered `prereg_cascade_flash.md`
 (frozen + hashed before code), classical toy only (1D lattice wave,
 parity projection, Fourier phase-shifting hologram analog), no
-physics/optics/real-energy claim. **A 6/8, B 5/8, FAILs kept, tests
-5/5 new.** Cascade: CF1 FAIL both sets, peak ratio 1.12 vs bar >1.5,
+physics/optics/real-energy claim. **A 6/8 (FAILs CF1, CF5),
+B 5/8 (FAILs CF1, CF4, CF5), FAILs kept, tests 5/5 new.** Cascade: CF1 FAIL both sets, peak ratio 1.12 vs bar >1.5,
 ~440/512 sites fired, ledger closure max residual 0.0025; CF3 gain
 per ledgered energy 22.6 vs sham 2.0 (~11x); exploratory theta=0.6
 peak 1.88, theta=0.8 peak 2.99 — amplification bought with ledgered

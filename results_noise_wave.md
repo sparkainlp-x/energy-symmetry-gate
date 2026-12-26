@@ -6,7 +6,7 @@ Classical toy only. No physics / real-energy / magnetic / brain
 claim. Preregistered in `prereg_noise_wave.md` (frozen + hashed
 before code, sha256 `1932ae65...`, re-verified after; earlier
 frozen files unchanged). Seed sets A 25270000 / B 25270100.
-Zero external replication. Local only, nothing pushed.
+Zero external replication.
 
 ## Score: 6/8 both seed sets (NW2, NW3 FAILs kept)
 

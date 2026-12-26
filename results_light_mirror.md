@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP)
 
 # On/Off Light Through Mirror — Observer Accuracy
-**8/8 preregistered on both seed sets, tests 5/5, local only, nothing pushed.
+**8/8 preregistered on both seed sets, tests 5/5.
 Classical toy only** (lock-in / chopped-light detection analog): no optics
 hardware, physics, or real-energy claim. Zero external replication.
 
@@ -76,4 +76,4 @@ Static x, Gaussian white detector noise, perfect timing except sham arm,
 no photon shot-noise scaling, parameters by construction, local seeds,
 zero external replication. Next falsifiable: chop-rate vs drift-spectrum
 (1/f) sweep, sync-jitter tolerance, intensity-fluctuation common mode,
-external withheld-seed run. Push only on Jean's word.
+external withheld-seed run.

@@ -17,7 +17,16 @@ python3 sim.py          # preregistered arms A/B, writes results.json (~100 s)
 python3 analysis.py     # exploratory domains/bias/cycle, writes analysis.json
 python3 mirrors.py      # symmetry mirrors addendum, writes results_mirrors.json
 python3 ablation.py     # A1-A8 ablation/adversarial, writes results_ablation.json (~3.5 min)
-python3 -m unittest test_sim test_mirrors test_ablation -v
+python3 mc.py           # Monte Carlo, writes results_mc.json
+python3 mc2.py          # threshold curve, writes results_mc2.json
+python3 wave.py         # wave switching/magnetic inversion
+python3 noise_wave.py   # noise-on-wave
+python3 planck_gate.py  # Planck measure gate (toy quantum q)
+python3 mirror_follow.py
+python3 light_mirror.py
+python3 cascade_flash.py
+python3 wave_delay.py   # time-delay propulsion proxy
+python3 -m unittest discover -p 'test_*.py' -v   # 75/75 total
 ```
 
 ## Headline (2026-12-25)
@@ -67,7 +76,8 @@ mirror-averaging crossover rho*=0.491/0.493 vs theory 0.5 (A6);
 100,000 unauthorized gate attempts (missing/forged/replay/dust/
 nonfinite) all rejected, state/ledger diff exactly 0.0 (A7);
 Verlet drift scales as dt^2, slope 1.998 (A8). Detail in REPORT.md
-ablation section and `results_ablation.json`. Nothing pushed yet.
+ablation section and `results_ablation.json`. Pushed to GitHub
+(main `e7b3bfc`, 2026-12-25, includes all addenda below).
 
 Files: `prereg.md` (frozen before code), `sim.py`, `analysis.py`,
 `test_sim.py`, `results.json`, `analysis.json`, `results.md`,
@@ -90,7 +100,7 @@ conditions: alignment at bias h=0.01, sigma0=0.1 is 0.844, Wilson
 at n=16; h=0.03 selects 512/512. Walls at h=0: mean 4.56,
 P(walls>=1)=0.996; paired h=0.03 removes 4.50 walls on average.
 Mirror estimator crossover rho*=0.498, CI width ~0.005 at M=4096.
-Detail in REPORT.md Monte Carlo section. Nothing pushed yet.
+Detail in REPORT.md Monte Carlo section. Pushed (main `e7b3bfc`).
 
 ## Monte Carlo threshold-curve addendum (2026-12-25)
 Preregistered separately (`prereg_mc2.md`, frozen before code):
@@ -102,7 +112,7 @@ the old A2 0.90 bar. Threshold h90=0.0116, paired-bootstrap CI
 [0.0110, 0.0121]; alignment 0.990 at h=0.019, saturated 1.000 from
 h=0.022. But sign alignment is not wall clearing: at h=0.013,
 92.9% of aligned states still carry >=2 domain walls. Detail in
-REPORT.md threshold-curve section. Nothing pushed yet.
+REPORT.md threshold-curve section. Pushed (main `e7b3bfc`).
 
 Files: `prereg_mc2.md`, `mc2.py`, `test_mc2.py`,
 `results_mc2.json`, `results_mc2.md`.
@@ -166,7 +176,9 @@ Classical toys only, zero external replication. Detail in
 
 ## Cascade flash hologram addendum (2026-12-25)
 Preregistered separately (`prereg_cascade_flash.md`, frozen + hashed
-before code): **A 6/8, B 5/8, FAILs kept, tests 5/5 new.**
+before code): **A 6/8, B 5/8, FAILs kept, tests 5/5 new**
+(A FAILs: CF1, CF5; B FAILs: CF1, CF4, CF5 — see
+`results_cascade_flash.json` checks per seed set).
 Cascade inside the wave: probe peak ratio 1.12 vs bar >1.5 (CF1 FAIL,
 both sets) — triggers saturate ~440/512 sites, each boost small, but
 ledger closure passed (max residual 0.0025) and downstream gain per
@@ -174,7 +186,8 @@ ledgered energy is 22.6 vs sham 2.0 (~11x, CF3): place and timing
 matter. Exploratory theta=0.6 gives peak 1.88, bought with ledgered
 work. Symmetry flash: one flash keeps the even part forever (parity
 conserved), erases the odd part; odd-truth harm 1.38 at sigma=0.3
-(CF5 FAIL, bar >2) but 8.5 at sigma=0.1 and 89 at sigma=0.03 — scope
+(CF5 FAIL both sets, bar >2; CF4 PASS on A, FAIL on B —
+sham snapshot metric flaw, kept) but 8.5 at sigma=0.1 and 89 at sigma=0.03 — scope
 law stands. Traceable hologram: 4-phase reconstruction correlation
 1.000 clean, 0.997 at sigma=0.1, single-frame 0.37; hash chain + HMAC
 seal catches tamper/forged/replay 100/100; unauthorized diff exactly

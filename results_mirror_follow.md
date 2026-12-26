@@ -8,7 +8,7 @@ report. No physics / optics / quantum / real-energy claim.
 Preregistered in `prereg_mirror_follow.md` (frozen + hashed before
 code, sha256 `005de91d...`, re-verified after; pilot disclosed
 there). Seed sets A 25270000+j / B 25270100+j, n=32 each, direction
-balanced. Zero external replication. Local only, nothing pushed.
+balanced. Zero external replication.
 
 ## Score: 8/8 preregistered on both seed sets, tests 5/5
 

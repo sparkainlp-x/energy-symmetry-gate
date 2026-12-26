@@ -64,7 +64,7 @@ Limits: 1D lattice, parameters by construction, gyroscopic analog
 only, HMAC toy key assumed, local seeds, zero external replication.
 Next falsifiable: spatial B-sign interface (mode conversion at a
 magnetic seam), switch-rate vs gain Pareto with damping, external
-withheld-seed run. Push only on Jean's word.
+withheld-seed run.
 
 Run: `python3 wave.py` (~44 s) ·
 `python3 -m unittest test_wave -v`

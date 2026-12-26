@@ -7,7 +7,7 @@ Classical toy only. "Planck measure gate" = toy resolution quantum q
 quantum/physics/real-energy claim. Prereg frozen before code
 (`prereg_planck_gate.md`, sha256 `5e3b8039...`, re-verified after).
 **Score: 7/8 on both seed sets, PG3 FAIL kept, tests 7/7.**
-Zero external replication. Local only, nothing pushed.
+Zero external replication.
 
 ## Headline
 The external observer is safe exactly when it cannot write. The
