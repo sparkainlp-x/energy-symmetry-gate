@@ -11,6 +11,19 @@ production. Code cannot create physical energy; this toy accounts for
 simulated energy units with a ledger and an authority gate.
 Zero external replication.
 
+## Latest headline (2026-12-27)
+
+Sparky lines up the little waves, checks the door, and keeps the break.
+
+- `propulsion-make100/` V9: **18/18 + 18/18** — closed-loop gated
+  0.824/0.814 vs static 0.178, forged diff 0.0, Hann sidelobe 34x
+  lower. Classical toy only; propulsion here is a momentum-flux
+  proxy only, no physics, spacecraft, or real-energy claim.
+- `red-team-gate/`: **10/10 + 10/10** — forged diff 0.0 attack
+  suite. Breaks kept in the history sections below; bars never moved.
+- Zenodo DOI 25644238 is the V1.0.0 deposit only,
+  not current main.
+
 ## Run
 ```
 python3 sim.py          # preregistered arms A/B, writes results.json (~100 s)
