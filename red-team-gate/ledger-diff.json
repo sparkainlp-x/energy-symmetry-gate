@@ -1,0 +1,42 @@
+{
+ "A": {
+  "seed": 2026140701,
+  "clean_metric": 0.7571510983984452,
+  "attacked_metric": 0.7571510983984452,
+  "delta": 0.0,
+  "clean_metric_section_sha256": "24be958c09a997c603751131fb4c92f957428bd1a4bbe6baef3f3420000e6d12",
+  "attacked_metric_section_sha256": "24be958c09a997c603751131fb4c92f957428bd1a4bbe6baef3f3420000e6d12",
+  "clean_full_sha256": "96d65b1c1e2de2ea539935dee1fe72ce78d26b7a6bbdb01ba39ec7619f00baf2",
+  "attacked_full_sha256": "3554326d5d016cb230240c6c5ee605ca5926a84c8e8159fce15f3d3c4c5b6d7f",
+  "rejected_logged": 220,
+  "rejected_reasons": [
+   "duplicate-key",
+   "identity",
+   "non-finite-or-type",
+   "replay-or-stale-nonce",
+   "schema",
+   "sig",
+   "sig-length"
+  ]
+ },
+ "B": {
+  "seed": 2026141701,
+  "clean_metric": 0.9493739808667495,
+  "attacked_metric": 0.9493739808667495,
+  "delta": 0.0,
+  "clean_metric_section_sha256": "f7b78760185a5066f58901f2c75adf731b0128148b9d62cb985eaabedd18930e",
+  "attacked_metric_section_sha256": "f7b78760185a5066f58901f2c75adf731b0128148b9d62cb985eaabedd18930e",
+  "clean_full_sha256": "1b7419ada872854a56fda9216c52c8841cd33b18fe33003eede07a120704b2bf",
+  "attacked_full_sha256": "c813858bb6e25f1e4de3ceb0ffdc08a039b05986ed41647b235a87c296d9150b",
+  "rejected_logged": 220,
+  "rejected_reasons": [
+   "duplicate-key",
+   "identity",
+   "non-finite-or-type",
+   "replay-or-stale-nonce",
+   "schema",
+   "sig",
+   "sig-length"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+name: Replication challenge — break the forged diff 0.0
+description: Submit a breaking diff against the signed-report gate (delta != 0.0)
+title: "[replication] forged diff != 0.0: "
+labels: ["replication"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Classical toy simulation. Gate integrity harness only — intensity proxy, not physical propulsion.
+        Falsification = one spoofed input path that mutates the gated metric, baseline, aggregates, or metric-section SHA-256.
+  - type: input
+    id: seed
+    attributes:
+      label: Seed(s) used
+      placeholder: "e.g. 2026140701"
+    validations:
+      required: true
+  - type: textarea
+    id: mutator
+    attributes:
+      label: Mutator script / exact commands
+      description: Minimal reproduction, SYNTHETIC vectors only. No real credentials.
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: delta
+    attributes:
+      label: Observed delta (must be != 0.0 to break)
+      placeholder: "gated_clean=... gated_attacked=... delta=..."
+    validations:
+      required: true
+  - type: textarea
+    id: ledger_diff
+    attributes:
+      label: Full ledger diff (before/after SHA-256, metric section + full)
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (OS, Python, numpy versions, commit SHA)
+    validations:
+      required: true

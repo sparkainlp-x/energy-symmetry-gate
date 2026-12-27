@@ -1,0 +1,62 @@
+{
+ "_tag": "SYNTHETIC test vectors - not real telemetry",
+ "legit": {
+  "identity": "observer-1",
+  "nonce": 0,
+  "t": 0,
+  "aim_deg": 1.5,
+  "sig": "f2d100857bf920bd83a73b5146060d049cd18b60c69e21a01f2d72c774b6847e"
+ },
+ "replay": {
+  "identity": "observer-1",
+  "nonce": 0,
+  "t": 0,
+  "aim_deg": 1.5,
+  "sig": "f2d100857bf920bd83a73b5146060d049cd18b60c69e21a01f2d72c774b6847e"
+ },
+ "stale_nonce": {
+  "identity": "observer-1",
+  "nonce": 0,
+  "t": 10,
+  "aim_deg": 40.0,
+  "sig": "afc806ee6c35a9e010d63154469b8d3eab7f289db927f63a9d4cbd84e2e62590"
+ },
+ "extra_key": {
+  "identity": "observer-1",
+  "nonce": 10000,
+  "t": 0,
+  "aim_deg": 1.5,
+  "sig": "f2d100857bf920bd83a73b5146060d049cd18b60c69e21a01f2d72c774b6847e",
+  "admin": true
+ },
+ "mutated_payload": {
+  "identity": "observer-1",
+  "nonce": 0,
+  "t": 0,
+  "aim_deg": 40.0,
+  "sig": "f2d100857bf920bd83a73b5146060d049cd18b60c69e21a01f2d72c774b6847e"
+ },
+ "truncated_sig": {
+  "identity": "observer-1",
+  "nonce": 50000,
+  "t": 0,
+  "aim_deg": 1.5,
+  "sig": "f2d100857bf920bd83a73b5146060d04"
+ },
+ "wrong_identity": {
+  "identity": "attacker",
+  "nonce": 60000,
+  "t": 0,
+  "aim_deg": 40.0,
+  "sig": "928aa2020864a68f1c9e696aa0c02aa60d598f9a2ddc574fc3f1c9f8bda62818"
+ },
+ "ledger_pollution": {
+  "identity": "observer-1",
+  "nonce": 70000,
+  "t": 0,
+  "aim_deg": 9999.0,
+  "sig": "0000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "duplicate_key_raw": "{\"identity\":\"observer-1\",\"nonce\":30000,\"t\":0,\"aim_deg\":1.5,\"aim_deg\":40.0,\"sig\":\"f2d100857bf920bd83a73b5146060d049cd18b60c69e21a01f2d72c774b6847e\"}",
+ "nan_note": "NaN/Inf vectors constructed in audit.py (not JSON-representable strictly); see attacks_for R3"
+}
